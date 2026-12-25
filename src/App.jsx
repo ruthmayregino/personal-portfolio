@@ -2,22 +2,24 @@ import { motion } from "framer-motion";
 import { useState, useEffect } from "react";
 import { FaEnvelope, FaPhone, FaFacebookF, FaInstagram, FaGithub } from "react-icons/fa";
 import "./App.css";
+import "public/pictures";
+
 
 export default function App() {
   const images = [
-    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/1me.jpeg",
-    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/2me.jpeg",
-    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/3me.jpeg",
-    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/4me.jpeg",
+    "pictures/1me.jpeg",
+    "pictures/2me.jpeg",
+    "pictures/3me.jpeg",
+    "pictures/4me.jpeg",
   ];
 
   const aboutImages = [
-    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/5.jpeg",
-    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/4.jpeg",
-    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/8.jpeg",
-    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/14.jpeg",
-    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/13.jpeg",
-    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/2.jpeg",
+    "pictures/5.jpeg",
+    "pictures/4.jpeg",
+    "pictures/8.jpeg",
+    "pictures/14.jpeg",
+    "pictures/13.jpeg",
+    "pictures/2.jpeg",
   ];
 
 
