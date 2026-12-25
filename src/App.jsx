@@ -5,19 +5,19 @@ import "./App.css";
 
 export default function App() {
   const images = [
-    "src/assets/home1.jpeg",
-    "src/assets/home2.jpeg",
-    "src/assets/home3.jpeg",
-    "src/assets/home4.jpeg",
-    "src/assets/home5.jpeg",
+    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/1me.jpeg",
+    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/2me.jpeg",
+    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/3me.jpeg",
+    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/4me.jpeg",
   ];
 
   const aboutImages = [
-    "src/assets/AboutMe1.jpeg",
-    "src/assets/AboutMe2.jpeg",
-    "src/assets/AboutMe3.jpeg",
-    "src/assets/AboutMe4.jpeg",
-    "src/assets/AboutMe5.jpeg",
+    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/5.jpeg",
+    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/4.jpeg",
+    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/8.jpeg",
+    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/14.jpeg",
+    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/13.jpeg",
+    "/Users/ruthmayregino/Desktop/personal-portfolio/public/pictures/2.jpeg",
   ];
 
 
