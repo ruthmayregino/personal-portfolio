@@ -105,16 +105,19 @@ export default function App() {
         {/* ===== ABOUT TEXT ===== */}
         <h2>About Ruth May</h2>
         <p>
-          Ruth May Regino is a highly driven and results-oriented professional dedicated to solving complex problems and fostering innovation within traditional environments. Originally hailing from Agno, Pangasinan, she currently resides in San Fernando City, Pampanga. She comes from a close-knit family, where she grew up alongside her two brothers. Ruth cherishes the memories of her childhood, especially the moments when her family was complete and filled with laughter and warmth. She loves spending time with her family, and her bond with them remains strong to this day, especially with her two nieces and nephews, Sofia Aeon and Eliseo Aaron.
+         Ruth May Regino is an aspiring Business Systems Analyst and Information Systems professional with a strong interest in understanding business processes, identifying operational inefficiencies, and developing practical technology-driven solutions. She believes that effective systems begin with understanding the problems they are intended to solve and the people who will use them.
         </p>
         <p>
-          Her unique background, rooted in hands-on technical experience and a passion for operational efficiency, fuels her commitment to introducing practical, technology-driven solutions that streamline workflows and cut down on waste. Growing up, Ruth’s family operated a business specializing in the fabrication of glass and aluminum products. From a young age, she learned the value of precision, patience, and hands-on problem-solving, skills that would later shape her professional approach.
+          Her approach to problem-solving is shaped by her academic background in Information Systems and hands-on experience in project management, software quality assurance, and business process improvement. Through her involvement in system development projects, she has gained experience in communicating with clients, gathering requirements, coordinating with development teams, evaluating system functionality, and ensuring that proposed solutions align with user needs and project objectives.
         </p>
         <p>
-          Ruth’s greatest professional passion lies in identifying bottlenecks and implementing accessible solutions that drive genuine change. This was exemplified during her tenure in government service, where she recognized a crucial challenge: the organization’s processes were slowed significantly by a reliance on traditional, paper-based workflows, despite having access to computers. Seeing this lack of technological advancement as a major problem, Ruth took the initiative to introduce a solution. She successfully advocated for and implemented the use of online storage platforms like Google Drive. This transition allowed the department to store documents digitally, facilitate easy, instant sharing of information among colleagues, and drastically reduce the time and resources spent on unnecessary printing and physical document handling.
+          During her experience in government service, Ruth recognized the inefficiencies of traditional, paper-based workflows despite the availability of computers and other digital resources. She took the initiative to introduce the use of online storage platforms, such as Google Drive, to improve document organization, information sharing, and collaboration within the department. This experience strengthened her belief that technology does not always require complex systems to create meaningful improvements; sometimes, the right solution begins with understanding an existing problem and making better use of available resources.
         </p>
         <p>
-          Ruth’s innate ability to fix, assemble, and optimize started at a young age, inherited from her parents. She carries with her the lessons from her upbringing: the importance of family, diligence, and practical problem-solving. These early experiences, combined with her professional journey, make Ruth a person who values both efficiency and meaningful connections, constantly striving to create solutions that improve the lives of others.
+          Currently, Ruth is further developing her analytical, technical, and project coordination skills through her involvement in an Information System Strategic Planning project for a local government unit. As a Project Manager and Lead Strategist, she participates in organizational assessment, process analysis, benchmarking, and the formulation of strategic technology recommendations.
+        </p>
+        <p>
+          Ruth aspires to bridge the gap between business needs and technological solutions by understanding organizational challenges, translating requirements into actionable recommendations, and working collaboratively with technical teams. She values continuous learning, critical thinking, and practical innovation, with the goal of helping organizations improve their processes through effective information systems.
         </p>
       </motion.section>
 
@@ -128,7 +131,7 @@ export default function App() {
         <h2>Current Project</h2>
 
         <div className="project-card" style={{ textAlign: "center" }}>
-          <a href="https://sleepywear-frontend.onrender.com/" target="_blank" rel="noopener noreferrer">
+          <a href="https://docs.google.com/document/d/1FpeUr31eHhS6noUd0UMqgEArafi7qqDudyjHGxf6Zck/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
             <img 
               src="src/assets/logo_orig.png" 
               alt="Sleepywears.ph Logo" 
